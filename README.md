@@ -14,12 +14,13 @@ Still to come: Woman, British; Man, American; Man, British.
 
 ## Add a voice to the app
 
-1. Open this page in the browser of your phone or computer and sign in to GitHub.
-2. Tap a file in the table. It is saved in your downloads.
-3. In Nuvro tap your name at the top, then **Voices**, then **With a link and a file instead**, then **Add a voice file**.
-4. Choose the file. The voice is ready at once and works without internet.
+In Nuvro tap your name at the top, then **Voices**, then **Download** beside the voice you want. It is loaded once and then works without internet.
 
-The **Download** button in the app does all this in one step. It works only when this repository is public. While it is private, use the steps above.
+If the download does not work on your device, use the file:
+
+1. Tap a file in the table above. It is saved in your downloads.
+2. In Nuvro tap your name at the top, then **Voices**, then **With a link and a file instead**, then **Add a voice file**.
+3. Choose the file. The voice is ready at once.
 
 A voice can be removed again in the same place. It is not part of the app's backup.
 
