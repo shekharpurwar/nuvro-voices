@@ -8,10 +8,11 @@ Recorded voices that read the pages of the Nuvro app aloud. They are not part of
 |---|---|---|
 | [alpha.voice](https://github.com/shekharpurwar/nuvro-voices/raw/main/alpha.voice) | Woman, Hindi | 73 MB |
 | [emma.voice](https://github.com/shekharpurwar/nuvro-voices/raw/main/emma.voice) | Woman, British | 60 MB |
+| [george.voice](https://github.com/shekharpurwar/nuvro-voices/raw/main/george.voice) | Man, British | 71 MB |
 | [heart.voice](https://github.com/shekharpurwar/nuvro-voices/raw/main/heart.voice) | Woman, American | 61 MB |
 | [omega.voice](https://github.com/shekharpurwar/nuvro-voices/raw/main/omega.voice) | Man, Hindi | 74 MB |
 
-Still to come: Man, American; Man, British.
+Still to come: Man, American.
 
 ## Add a voice to the app
 
